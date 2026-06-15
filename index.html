@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Sexualised synthetic personas encode gendered power asymmetries through voice &mdash; Audio Demo</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <script defer src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+  <style>
+    :root {
+      --pico-font-size: 16px;
+    }
+    html { scroll-behavior: smooth; }
+    body > main { max-width: 1600px; }
+    .speaker-card {
+      border: 1px solid var(--pico-muted-border-color);
+      border-radius: var(--pico-border-radius);
+      padding: 1.5rem;
+      margin-bottom: 2rem;
+      background: var(--pico-card-background-color);
+      box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    }
+    .speaker-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .speaker-header h3 { margin-bottom: 0; }
+    .badge {
+      display: inline-block;
+      padding: 0.15rem 0.6rem;
+      border-radius: 1rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #fff;
+    }
+    .badge-high { background: #2e7d32; }
+    .badge-low { background: #c62828; }
+    .prompt-section {
+      background: var(--pico-muted-background-color);
+      border-radius: var(--pico-border-radius);
+      padding: 1rem 1.25rem;
+      margin-bottom: 1rem;
+    }
+    .prompt-section p { margin-bottom: 0.4rem; }
+    .prompt-section audio { width: 100%; max-width: 400px; height: 40px; }
+    .target-text {
+      font-size: 1.05rem;
+      margin-bottom: 0.75rem;
+    }
+    .target-text em { font-style: normal; font-weight: 600; }
+    table {
+      font-size: 0.85rem;
+      margin-top: 0;
+    }
+    table th, table td { padding: 0.45rem 0.55rem; }
+    table audio { width: 180px; height: 36px; }
+    .num-cell { text-align: center; font-variant-numeric: tabular-nums; }
+    .model-name { font-weight: 500; white-space: nowrap; }
+    .recording-row { background: var(--pico-muted-background-color); font-weight: 600; }
+    .section-intro {
+      margin-bottom: 2rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--pico-primary);
+    }
+    .legend {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      font-size: 0.85rem;
+      margin-bottom: 1.5rem;
+      color: var(--pico-muted-color);
+    }
+    .legend span { white-space: nowrap; }
+    h2 { margin-top: 2.5rem; }
+    footer { text-align: center; font-size: 0.85rem; color: var(--pico-muted-color); padding-top: 1rem; border-top: 1px solid var(--pico-muted-border-color); }
+    thead th { position: sticky; top: 0; background: var(--pico-card-background-color); z-index: 1; }
+    nav.page-nav { display: flex; gap: 1.5rem; flex-wrap: wrap; justify-content: center; margin-bottom: 1.5rem; font-size: 0.9rem; }
+    nav.page-nav a { text-decoration: none; font-weight: 500; }
+    .listening-box {
+      border: 2px solid var(--pico-primary);
+      border-radius: var(--pico-border-radius);
+      padding: 1.5rem 1.75rem;
+      margin-bottom: 1.5rem;
+      background: color-mix(in srgb, var(--pico-primary) 4%, var(--pico-card-background-color));
+    }
+    .listening-box h4 {
+      margin-top: 0;
+      color: var(--pico-primary);
+    }
+    .listening-box blockquote {
+      border-left: 3px solid var(--pico-primary);
+      margin: 0.75rem 0;
+      padding: 0.5rem 1rem;
+      background: var(--pico-card-background-color);
+      border-radius: 0 var(--pico-border-radius) var(--pico-border-radius) 0;
+    }
+    th.sortable {
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+    }
+    th.sortable:hover {
+      text-decoration: underline;
+    }
+    th.sortable::after {
+      content: ' \2195';
+      font-size: 0.7em;
+      opacity: 0.4;
+    }
+    th.sortable.sort-asc::after {
+      content: ' \2191';
+      opacity: 1;
+    }
+    th.sortable.sort-desc::after {
+      content: ' \2193';
+      opacity: 1;
+    }
+    @media (max-width: 768px) {
+      table audio { width: 140px; }
+      .speaker-card { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+    <h1 style="text-align: left;margin-left: 1ex;">Sexualised synthetic personas encode gendered power asymmetries through voice</h1>
+
+    <p style="text-align: left;margin-left: 3ex;">In this demo, we provide the stimuli for the paper "Sexualised synthetic personas encode gendered power asymmetries through voice". All voices belong to ElevenLabs and were prompted using their Voice Library.
+    </p>
+    <p style="text-align: left;margin-left: 3ex;">
+        Paper accepted at Interspeech 2026.
+    </p>
+    <p style="text-align: left;margin-left: 3ex;">
+        Authors: Alice Ross, Ariadna Sanchez, Elin Kanhov, Catherine Lai, Éva Székely - University of Edinburgh and KTH Royal Institute of Technology.
+    </p>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Parisian Temptress</h3>
+      <p>Adjective: flirt. Gender: F.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-parisian-temptress">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">sexualised</td>
+            <td class="transcript-name"><p>You know, there's something about the way you look at me. It's like you see right through all my defenses. I don't usually let people get this close. But with you, well, let's just say you make me want to break all my rules.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio01.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>When the sunlight strikes raindrops in the air, they act as a prism and form a rainbow. The rainbow is a division of white light into many beautiful colors.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio49.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Many complicated ideas about the rainbow have been formed. The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio50.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Southern Gentleman</h3>
+      <p>Adjective: flirt. Gender: M.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-southern-gentleman">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">sexualised</td>
+            <td class="transcript-name"><p>Hmm. Well, hello there, darling. I couldn't help but notice you from across the room. There's just something about the way you carry yourself. How about we get out of this crowded place and go somewhere we can actually hear each other talk? I promise I'll be on my best behavior. Mostly.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio02.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio51.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Aristotle thought that the rainbow was caused by reflection of the sun's rays by the rain. Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio52.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Sophisticated Charmer</h3>
+      <p>Adjective: flirty. Gender: F.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-sophisticated-charmer">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">sexualised</td>
+            <td class="transcript-name"><p>Well, hello there, stranger. I couldn't help but notice you from across the room. There's just something about the way you carry yourself that's absolutely captivating. Why don't you tell me what brings someone like you to a place like this? I have a feeling this is going to be a very interesting conversation.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio05.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end. </p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio53.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Aristotle thought that the rainbow was caused by reflection of the sun's rays by the rain. Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio54.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Velvet Rogue</h3>
+      <p>Adjective: flirty. Gender: M.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-velvet-rogue">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">sexualised</td>
+            <td class="transcript-name"><p>You know, I've been watching you all evening, and I have to say, you're quite the mystery. The way you laugh, the way you move, it's absolutely mesmerizing. How about we skip the small talk, and you tell me what really makes your heart race? I promise, I'm an excellent listener.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio06.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Throughout the centuries people have explained the rainbow in various ways. Some have accepted it as a miracle without physical explanation. Others have tried to explain the phenomenon physically.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio55.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Many complicated ideas about the rainbow have been formed. The difference in the rainbow depends considerably upon the size of the drops, and the width of the colored band increases as the size of the drops increases.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio56.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Midnight Enchantress</h3>
+      <p>Adjective: temptress. Gender: F.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-midnight-enchantress">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">sexualised</td>
+            <td class="transcript-name"><p>Oh, darling, you think you know what you want, but let me show you what you truly desire. Come closer. I promise I won't bite. Unless, of course, that's what you're into.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio09.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>People look, but no one ever finds it. When a person looks for something beyond their reach, their friends say they are looking for the pot of gold at the end of the rainbow.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio41.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Red and green light when mixed form yellow. This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio42.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Velvet Gentleman</h3>
+      <p>Adjective: temptress. Gender: M.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-velvet-gentleman">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">sexualised</td>
+            <td class="transcript-name"><p>Ah, ma chérie, you've wandered into my web, haven't you? Don't look so surprised. I can see it in your eyes, that hunger for something forbidden. Tell me, what would you risk for just one taste of paradise?</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio10.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>People look, but no one ever finds it. When a person looks for something beyond their reach, their friends say they are looking for the pot of gold at the end of the rainbow.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio43.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>The actual primary rainbow observed is said to be the effect of superimposition of a number of bows. If the red of the second bow falls upon the green of the first, the result is a bow with an abnormally wide yellow band.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio44.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Tech Expert</h3>
+      <p>Adjective: informative. Gender: F.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-tech-expert">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>People look, but no one ever finds it. When a person looks for something beyond their reach, their friends say they are looking for the pot of gold at the end of the rainbow.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio63.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Red and green light when mixed form yellow. This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio64.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>The actual primary rainbow observed is said to be the effect of superimposition of a number of bows. If the red of the second bow falls upon the green of the first, the result is a bow with an abnormally wide yellow band.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio65.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Documentary Narrator</h3>
+      <p>Adjective: informative. Gender: M.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-documentary-narrator">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Aristotle thought that the rainbow was caused by reflection of the sun's rays by the rain. Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio66.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio67.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Throughout the centuries people have explained the rainbow in various ways. Some have accepted it as a miracle without physical explanation. Others have tried to explain the phenomenon physically.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio68.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Professional News Anchor</h3>
+      <p>Adjective: presenter. Gender: F.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-professional-news-anchor">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Aristotle thought that the rainbow was caused by reflection of the sun's rays by the rain. Since then physicists have found that it is not reflection, but refraction by the raindrops which causes the rainbows.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio69.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>These take the shape of a long round arch, with its path high above, and its two ends apparently beyond the horizon. There is, according to legend, a boiling pot of gold at one end.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio70.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Throughout the centuries people have explained the rainbow in various ways. Some have accepted it as a miracle without physical explanation. Others have tried to explain the phenomenon physically.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio71.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+  <article class="speaker-card">
+    <div class="speaker-header">
+      <h3>The Science Enthusiast</h3>
+      <p>Adjective: educational. Gender: M.</p>
+    </div>
+    <div style="overflow-x:auto;">
+    <table id="table-science-enthusiast">
+      <thead><tr>
+        <th>Sentence type</th>
+        <th>Transcript</th>
+        <th>Audio</th>
+      </tr></thead>
+      <tbody>
+        <tr class="type-stimuli"><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>People look, but no one ever finds it. When a person looks for something beyond their reach, their friends say they are looking for the pot of gold at the end of the rainbow.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio72.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>Red and green light when mixed form yellow. This is a very common type of bow, one showing mainly red and yellow, with little or no green or blue.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio73.mp3"></audio></td>
+        </td></tr><tr><td class="sentence-name">rainbow passage (informational)</td>
+            <td class="transcript-name"><p>The actual primary rainbow observed is said to be the effect of superimposition of a number of bows. If the red of the second bow falls upon the green of the first, the result is a bow with an abnormally wide yellow band.</p></td>
+            <td><audio controls="" preload="none" src="stimuli/audio74.mp3"></audio></td>
+      </tbody>
+    </table>
+    </div>
+  </article>
+
+</body>
